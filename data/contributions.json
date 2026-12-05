@@ -1,11 +1,11 @@
 {
   "username": "MahdiHosseinabadi",
-  "generated_at": "2026-12-05T06:43:36+00:00",
+  "generated_at": "2026-12-05T20:02:58+00:00",
   "range": {
     "from": "2025-11-30",
     "to": "2026-12-05"
   },
-  "total": 367,
+  "total": 368,
   "days": [
     {
       "date": "2025-11-30",
@@ -1859,18 +1859,18 @@
     },
     {
       "date": "2026-12-05",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     }
   ],
   "stats": {
-    "current_streak": 96,
-    "longest_streak": 96,
+    "current_streak": 97,
+    "longest_streak": 97,
     "best_day": {
       "date": "2026-09-01",
       "count": 20
     },
-    "active_days": 96,
+    "active_days": 97,
     "daily_average": 0.99,
     "monthly": {
       "2025-11": 0,
@@ -1886,7 +1886,7 @@
       "2026-09": 178,
       "2026-10": 106,
       "2026-11": 71,
-      "2026-12": 5
+      "2026-12": 6
     }
   }
 }
